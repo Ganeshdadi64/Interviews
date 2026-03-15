@@ -132,7 +132,7 @@ Developer Push Code
         ▼
  Deploy Application
 
-
+```
 # DevOps Interview Questions and Answers
 
 ---
